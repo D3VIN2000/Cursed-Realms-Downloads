@@ -1,0 +1,870 @@
+{
+	"format": 1,
+	"kind": "game",
+	"game": "Cursed Realms",
+	"base_url": "https://raw.githubusercontent.com/D3VIN2000/Cursed-Realms-Downloads/main/",
+	"serial": 527520,
+	"published": "2027-01-02",
+	"versions": [
+		{
+			"version": "0.12",
+			"stage": "Beta",
+			"date": "2027-01-02",
+			"headline": "Vorbereitung für weitere Sprachen",
+			"summary": "Ein kleines technisches Update. Das Spiel kann jetzt weitere Sprachen anzeigen, sobald es Übersetzungen gibt. Noch ist alles auf Deutsch, und am Spiel selbst ändert sich nichts.",
+			"save_version": 6,
+			"protocol": 14,
+			"sections": [
+				{
+					"title": "Technik",
+					"items": [
+						"Alle Texte lassen sich jetzt übersetzen. Sobald eine zweite Sprache fertig ist, erscheint in den Einstellungen eine Auswahl.",
+						"Im Koop wird später jeder seine eigene Sprache sehen können.",
+						"Die Lizenztexte liegen jetzt in jedem Download."
+					]
+				},
+				{
+					"title": "Gut zu wissen",
+					"items": [
+						"Dein Spielstand bleibt erhalten.",
+						"Zum gemeinsamen Spielen brauchen alle Beta 0.12."
+					]
+				}
+			],
+			"known_issues": [
+				"Koop klappt nur, wenn alle Beta 0.12 haben.",
+				"Windows und macOS warnen beim ersten Start, weil das Spiel kein bezahltes Zertifikat hat. Die Schritte stehen in der LIES_MICH.txt."
+			],
+			"media": [],
+			"platforms": {
+				"windows": {
+					"path": "Downloads/Beta 0.12/Windows/Cursed-Realms-Beta-0.12-Windows.zip",
+					"size": 84814697,
+					"sha256": "392549e5faad278cb097f4d50d7c75e10c578f41fd3cb9732dde39a795dbb573",
+					"program": "Cursed Realms/CursedRealms.exe",
+					"files": {
+						"Cursed Realms/CursedRealms.exe": {
+							"size": 158134312,
+							"sha256": "360554cedbd8f669658c8937a315c8b2d742648eaf9e1226f3fe9ba74239938b"
+						},
+						"Cursed Realms/LIES_MICH.txt": {
+							"size": 545,
+							"sha256": "de8500d688844ebff5e6ed7346ec19d264d7002d2a885be34a897b398de517e5"
+						},
+						"Cursed Realms/BUILD_INFO.txt": {
+							"size": 290,
+							"sha256": "71d6851f6d7af1e7a5e9d9357d4ba8f5243118c8606623ff0b13a3fe4615d989"
+						},
+						"Cursed Realms/LIZENZEN.txt": {
+							"size": 93539,
+							"sha256": "1755b9bdccaa779499be9953aeacb6168990ec4ca8c6bb5329ab6121f57033e7"
+						}
+					},
+					"url": "https://raw.githubusercontent.com/D3VIN2000/Cursed-Realms-Downloads/main/Downloads/Beta%200.12/Windows/Cursed-Realms-Beta-0.12-Windows.zip",
+					"requires": "Windows 10 oder neuer"
+				},
+				"macos": {
+					"path": "Downloads/Beta 0.12/macOS/Cursed-Realms-Beta-0.12-macOS.zip",
+					"size": 104706806,
+					"sha256": "e8bfd07c56e941f38f1d2d3f423fffb368e7ea4946b623b5ac1be67238c3caeb",
+					"program": "Cursed Realms.app/Contents/MacOS/Cursed Realms",
+					"files": {
+						"Cursed Realms.app/Contents/Info.plist": {
+							"size": 1960,
+							"sha256": "65a85968c59314004c8dab8ad04775d949b68fa0df1300319c417fbf5b6da708"
+						},
+						"Cursed Realms.app/Contents/_CodeSignature/CodeResources": {
+							"size": 3183,
+							"sha256": "6f95d3cf4520e5b7fe49c9af3f1f70cdf0f2f58603db2c97e1d25428803a6ad9"
+						},
+						"Cursed Realms.app/Contents/PkgInfo": {
+							"size": 9,
+							"sha256": "7e50a30efad50208a173203ced60818d693bb61266b75aa10927d1a2adce80cb"
+						},
+						"Cursed Realms.app/Contents/Resources/PrivacyInfo.xcprivacy": {
+							"size": 229,
+							"sha256": "0535353bb08c25b8ce5ed9ac7e442a5994f402e0f6cbc4bed668cfc63c2ceac3"
+						},
+						"Cursed Realms.app/Contents/Resources/Cursed Realms.pck": {
+							"size": 53557272,
+							"sha256": "04b3b8dd299c1efb2b04790dd336b64de5d9ae446bf2a953731d3c3dd639f36d"
+						},
+						"Cursed Realms.app/Contents/Resources/icon.icns": {
+							"size": 885720,
+							"sha256": "7dce0fba5177be4b41bcbccf362f975b500ee2a88e88a7cb2efefc6846d5c6f4"
+						},
+						"Cursed Realms.app/Contents/MacOS/Cursed Realms": {
+							"size": 149260672,
+							"sha256": "ff7e866f6c866de97469bdd666ef27bee313d41dc9e37e73828d3df177a4985e"
+						},
+						"LIZENZEN.txt": {
+							"size": 93539,
+							"sha256": "1755b9bdccaa779499be9953aeacb6168990ec4ca8c6bb5329ab6121f57033e7"
+						}
+					},
+					"url": "https://raw.githubusercontent.com/D3VIN2000/Cursed-Realms-Downloads/main/Downloads/Beta%200.12/macOS/Cursed-Realms-Beta-0.12-macOS.zip",
+					"requires": "Apple Silicon und Intel"
+				},
+				"linux": {
+					"path": "Downloads/Beta 0.12/Linux/Cursed-Realms-Beta-0.12-Linux.tar.gz",
+					"size": 77560460,
+					"sha256": "46ac4110309ca346513e29f643b80ef10835bb3b6caa94373d02178b36723f33",
+					"program": "Cursed Realms/CursedRealms.x86_64",
+					"files": {
+						"Cursed Realms/LIZENZEN.txt": {
+							"size": 93539,
+							"sha256": "1755b9bdccaa779499be9953aeacb6168990ec4ca8c6bb5329ab6121f57033e7"
+						},
+						"Cursed Realms/LIES_MICH.txt": {
+							"size": 556,
+							"sha256": "826d22c0e14b19bf32b6f823fc2adb2ea0fdbb85dff2b03c2728e3f2528692c6"
+						},
+						"Cursed Realms/BUILD_INFO.txt": {
+							"size": 291,
+							"sha256": "7c5ea51674ac412fb06badb4956558e7c34041750a08927bace3ded33d02aef3"
+						},
+						"Cursed Realms/CursedRealms.x86_64": {
+							"size": 129385256,
+							"sha256": "df28037607ab4575c48efc5f6e1afc4202fbe179e9a58cc3e25150070ade66b0"
+						}
+					},
+					"url": "https://raw.githubusercontent.com/D3VIN2000/Cursed-Realms-Downloads/main/Downloads/Beta%200.12/Linux/Cursed-Realms-Beta-0.12-Linux.tar.gz",
+					"requires": "64 Bit"
+				}
+			},
+			"is_beta": true
+		},
+		{
+			"version": "0.11",
+			"stage": "Beta",
+			"date": "2027-01-01",
+			"headline": "Kälte, brechendes Eis und 14 neue Gegner",
+			"summary": "Die Frostmark ist jetzt ein echter Überlebenskampf mit Schneestürmen, Lagerfeuern und Eis, das unter dir bricht. In allen Welten warten neue Gegner. Außerdem zählt dein Run endlich über alle Welten hinweg: Zeit, Besiegte und Gold bleiben erhalten.",
+			"save_version": 6,
+			"protocol": 14,
+			"sections": [
+				{
+					"title": "Behoben",
+					"items": [
+						"Das Fenster zum Waffentausch öffnet sich nur noch, wenn du die Taste drückst. An der Waffe steht, welche.",
+						"Zeit, besiegte Gegner und Bosse zählen über alle Welten eines Runs weiter.",
+						"Gold wird erst am Ende des ganzen Runs in Orden getauscht. Dafür zählt die Zeit aller Welten."
+					]
+				},
+				{
+					"title": "Die Frostmark",
+					"items": [
+						"Schneestürme in drei Stärken. Ohne Feuer wird dir immer kälter.",
+						"Lagerfeuer wärmen alle Spieler zugleich. Im Sturm zeigt ein Pfeil zum nächsten.",
+						"Viele neue Eisflächen. Dünnes Eis bekommt Risse und bricht, auch unter Gegnern."
+					]
+				},
+				{
+					"title": "Neue Gegner und Zustände",
+					"items": [
+						"14 neue Gegner. In jeder Welt gibt es welche, die explodieren, und welche, die den Boden gefährlich machen.",
+						"Acht Zustände wie Gift, Feuer, Kälte und Dornen. Oben links siehst du, was dich behindert und wie lange noch.",
+						"Gegen jeden hilft etwas: Heilmittel, ein Dash oder ein Lagerfeuer. Mehr steht in der Hilfe unter „Zustände“."
+					]
+				}
+			],
+			"known_issues": [
+				"Koop klappt nur, wenn alle Beta 0.11 haben.",
+				"Windows und macOS warnen beim ersten Start, weil das Spiel kein bezahltes Zertifikat hat. Die Schritte stehen in der LIES_MICH.txt."
+			],
+			"media": [
+				{
+					"path": "Media/0.11/sturm.webp",
+					"type": "image",
+					"title": "Schneesturm in der Frostmark: Das Lagerfeuer wärmt",
+					"size": 94116,
+					"sha256": "abca778af9b9f4e5a58b2532d767603ff7ccba4b58639cdbef0c7a31408e48e9"
+				},
+				{
+					"path": "Media/0.11/eis.webp",
+					"type": "image",
+					"title": "Dünnes Eis bricht",
+					"size": 107650,
+					"sha256": "319a1265e6808e65b2f48ce756631d5e33eb09addc7ed48478c87e93420ad4df"
+				},
+				{
+					"path": "Media/0.11/gegner.webp",
+					"type": "image",
+					"title": "Die 14 neuen Gegner",
+					"size": 118624,
+					"sha256": "4f0e7fe4ea08c0ab99706abcee4c3b56d81b271a77b2a97b0a6e260fc5ff9f7d"
+				}
+			],
+			"platforms": {
+				"windows": {
+					"path": "Downloads/Beta 0.11/Windows/Cursed-Realms-Beta-0.11-Windows.zip",
+					"size": 84778596,
+					"sha256": "af4679b88393cb3b2b8ac655198e62f592b82b1725b92d56a9626b24ea2933f0",
+					"program": "Cursed Realms/CursedRealms.exe",
+					"files": {
+						"Cursed Realms/CursedRealms.exe": {
+							"size": 158125720,
+							"sha256": "99d8b51967a62b6b622ae78aba20d5277b5834270b79e6f8686b8e9f05583e56"
+						},
+						"Cursed Realms/LIES_MICH.txt": {
+							"size": 545,
+							"sha256": "de8500d688844ebff5e6ed7346ec19d264d7002d2a885be34a897b398de517e5"
+						},
+						"Cursed Realms/BUILD_INFO.txt": {
+							"size": 290,
+							"sha256": "6d4eb021e07e0bc8b8aa74f1c2f551a6ec4e4c96fa7dbd9322389949096a58d2"
+						}
+					},
+					"url": "https://raw.githubusercontent.com/D3VIN2000/Cursed-Realms-Downloads/main/Downloads/Beta%200.11/Windows/Cursed-Realms-Beta-0.11-Windows.zip",
+					"requires": "Windows 10 oder neuer"
+				},
+				"macos": {
+					"path": "Downloads/Beta 0.11/macOS/Cursed-Realms-Beta-0.11-macOS.zip",
+					"size": 104671145,
+					"sha256": "9080eed4c25e686d4a678205eb33c81dff50c41e57f0513162c4e0770efa110e",
+					"program": "Cursed Realms.app/Contents/MacOS/Cursed Realms",
+					"files": {
+						"Cursed Realms.app/Contents/Info.plist": {
+							"size": 1960,
+							"sha256": "d6d82c1ec125e9858691e9644fca92efaf51fa4c1d785eab8de3947d00667353"
+						},
+						"Cursed Realms.app/Contents/_CodeSignature/CodeResources": {
+							"size": 3183,
+							"sha256": "1b9e45c117b26ebff9bb21c5e4ebb174e05eab601981ecf2be7a4d6e243ccaf0"
+						},
+						"Cursed Realms.app/Contents/PkgInfo": {
+							"size": 9,
+							"sha256": "7e50a30efad50208a173203ced60818d693bb61266b75aa10927d1a2adce80cb"
+						},
+						"Cursed Realms.app/Contents/Resources/PrivacyInfo.xcprivacy": {
+							"size": 229,
+							"sha256": "0535353bb08c25b8ce5ed9ac7e442a5994f402e0f6cbc4bed668cfc63c2ceac3"
+						},
+						"Cursed Realms.app/Contents/Resources/Cursed Realms.pck": {
+							"size": 53548684,
+							"sha256": "1387d55d8538e1ea4e03f112dcfb4ed78d5699feaa4d3457792d11587ee6982c"
+						},
+						"Cursed Realms.app/Contents/Resources/icon.icns": {
+							"size": 885720,
+							"sha256": "7dce0fba5177be4b41bcbccf362f975b500ee2a88e88a7cb2efefc6846d5c6f4"
+						},
+						"Cursed Realms.app/Contents/MacOS/Cursed Realms": {
+							"size": 149260672,
+							"sha256": "47f30103a64851805cdd2bebcae9e35780324bec153709c89801656015736454"
+						}
+					},
+					"url": "https://raw.githubusercontent.com/D3VIN2000/Cursed-Realms-Downloads/main/Downloads/Beta%200.11/macOS/Cursed-Realms-Beta-0.11-macOS.zip",
+					"requires": "Apple Silicon und Intel"
+				},
+				"linux": {
+					"path": "Downloads/Beta 0.11/Linux/Cursed-Realms-Beta-0.11-Linux.tar.gz",
+					"size": 77522318,
+					"sha256": "f5049205836000bfb42bbe77d4f39c5537c2df071ea0c0f3320545973ef00f16",
+					"program": "Cursed Realms/CursedRealms.x86_64",
+					"files": {
+						"Cursed Realms/LIES_MICH.txt": {
+							"size": 556,
+							"sha256": "826d22c0e14b19bf32b6f823fc2adb2ea0fdbb85dff2b03c2728e3f2528692c6"
+						},
+						"Cursed Realms/BUILD_INFO.txt": {
+							"size": 291,
+							"sha256": "7b174e76543680f3f762c45c0cfde2390817123134d2e2ce2a90434d0c449494"
+						},
+						"Cursed Realms/CursedRealms.x86_64": {
+							"size": 129376664,
+							"sha256": "f6d4aac0732c55ae6a2998a8bd243963032e4d854ea5e90f8a4ea9331eb18c5a"
+						}
+					},
+					"url": "https://raw.githubusercontent.com/D3VIN2000/Cursed-Realms-Downloads/main/Downloads/Beta%200.11/Linux/Cursed-Realms-Beta-0.11-Linux.tar.gz",
+					"requires": "64 Bit"
+				}
+			},
+			"is_beta": true
+		},
+		{
+			"version": "0.10",
+			"stage": "Beta",
+			"date": "2027-01-01",
+			"headline": "Dein eigener Story-Held und verlässliches Aufhelfen",
+			"summary": "In der Story spielst du jetzt einen Helden, den du wirklich selbst gemacht hast: mit eigener Frisur, eigenen Farben und eigenen Fähigkeiten. Und im Koop klappt das Aufhelfen endlich auch mitten im Kampf. Dein Spielstand und deine Story-Helden bleiben erhalten.",
+			"save_version": 6,
+			"protocol": 13,
+			"sections": [
+				{
+					"title": "Eigener Story-Held",
+					"items": [
+						"Figur, Frisur, Bart, Hautfarbe, Augen, drei Kleidungsfarben und Kleinigkeiten wie Brille, Narbe oder Schal.",
+						"Rüstung, Krawatte und Krone sieht man jetzt am Helden.",
+						"Umziehen geht jederzeit, im Tagebuch oder auf dem Speicherplatz.",
+						"Besondere Farben und Kleinigkeiten gibt es mit höheren Klassenstufen."
+					]
+				},
+				{
+					"title": "Fähigkeiten und Attribute",
+					"items": [
+						"18 neue Fähigkeiten in sechs Bereichen: Angriff, Verteidigung, Heilung, Mobilität, Magie und Unterstützung.",
+						"Jede lässt sich zweimal verbessern. Drei aktive legst du auf die Tasten 1, 2 und 3, dazu zwei passive.",
+						"Fünf Attribute, die du mit jedem Aufstieg steigern kannst.",
+						"Alte Story-Helden bekommen alle Punkte nachträglich."
+					]
+				},
+				{
+					"title": "Koop",
+					"items": [
+						"Aufhelfen: Kleine Treffer bremsen nur kurz. Nur sehr starke Treffer und Angriffe von Bossen unterbrechen, und der Fortschritt geht dabei nicht verloren.",
+						"Behoben: Manchmal sah ein Mitspieler nicht, dass jemand gefallen war, und konnte nicht helfen.",
+						"In eine laufende Story kann man jetzt dazukommen. Der Gastgeber holt neue Mitspieler im nächsten ruhigen Moment ab."
+					]
+				}
+			],
+			"known_issues": [
+				"Koop klappt nur, wenn alle Beta 0.10 haben.",
+				"Starte deine Story-Helden nicht wieder mit Beta 0.9: Die alte Version kennt Aussehen und Fähigkeiten nicht und würde sie beim Speichern verlieren.",
+				"Windows und macOS warnen beim ersten Start, weil das Spiel kein bezahltes Zertifikat hat. Die Schritte stehen in der LIES_MICH.txt."
+			],
+			"media": [
+				{
+					"path": "Media/0.10/eigene_helden.webp",
+					"type": "image",
+					"title": "Vier selbst gemachte Helden in Muffelbrück",
+					"size": 91558,
+					"sha256": "62bbd7aa14fac66a47558980a5dcfcdac48e5ebec4aafb20ede1856d271bd2e7"
+				},
+				{
+					"path": "Media/0.10/spiegel.webp",
+					"type": "image",
+					"title": "Der Spiegel: Hier gestaltest du deinen Helden",
+					"size": 63686,
+					"sha256": "f706f4101cf9276f9030429044f2b3eb63de047f0a2e7d442553b9152e665716"
+				},
+				{
+					"path": "Media/0.10/faehigkeiten.webp",
+					"type": "image",
+					"title": "Fähigkeiten lernen, verbessern und anlegen",
+					"size": 78240,
+					"sha256": "3f9705fe483ecdeefc81010216f2ffc165da1b0e3dfcdb93a1c712b2254cdbbf"
+				}
+			],
+			"platforms": {
+				"windows": {
+					"path": "Downloads/Beta 0.10/Windows/Cursed-Realms-Beta-0.10-Windows.zip",
+					"size": 84653002,
+					"sha256": "bf4de75a2093e222a10a4fe9028eb4ceb53e4ea6d34feee5c1ef3aac83dc1df5",
+					"program": "Cursed Realms/CursedRealms.exe",
+					"files": {
+						"Cursed Realms/CursedRealms.exe": {
+							"size": 157899368,
+							"sha256": "b73f622c559f1f85420b6b440e12e3257592a33b0e2ab844f6cf69679ec33199"
+						},
+						"Cursed Realms/LIES_MICH.txt": {
+							"size": 545,
+							"sha256": "de8500d688844ebff5e6ed7346ec19d264d7002d2a885be34a897b398de517e5"
+						},
+						"Cursed Realms/BUILD_INFO.txt": {
+							"size": 290,
+							"sha256": "40e30cc07da6f8cb67a5c63c986bc50986c4b628d11ac244d6c3d26aedc9dda4"
+						}
+					},
+					"url": "https://raw.githubusercontent.com/D3VIN2000/Cursed-Realms-Downloads/main/Downloads/Beta%200.10/Windows/Cursed-Realms-Beta-0.10-Windows.zip",
+					"requires": "Windows 10 oder neuer"
+				},
+				"macos": {
+					"path": "Downloads/Beta 0.10/macOS/Cursed-Realms-Beta-0.10-macOS.zip",
+					"size": 104549790,
+					"sha256": "26ac32c569352c48c4f3e860a46342ce7655adcdfb26997bbe0fbc075a5c0d50",
+					"program": "Cursed Realms.app/Contents/MacOS/Cursed Realms",
+					"files": {
+						"Cursed Realms.app/Contents/Info.plist": {
+							"size": 1960,
+							"sha256": "12b9d24d1833b26c15883afd3c14286b3589f15bca4c8199fae89cf138f6dee2"
+						},
+						"Cursed Realms.app/Contents/_CodeSignature/CodeResources": {
+							"size": 3183,
+							"sha256": "55050a273220df9975243fa45f5a4dfd6c9a61a412c382eb9b9ed1984f809d11"
+						},
+						"Cursed Realms.app/Contents/PkgInfo": {
+							"size": 9,
+							"sha256": "7e50a30efad50208a173203ced60818d693bb61266b75aa10927d1a2adce80cb"
+						},
+						"Cursed Realms.app/Contents/Resources/PrivacyInfo.xcprivacy": {
+							"size": 229,
+							"sha256": "0535353bb08c25b8ce5ed9ac7e442a5994f402e0f6cbc4bed668cfc63c2ceac3"
+						},
+						"Cursed Realms.app/Contents/Resources/Cursed Realms.pck": {
+							"size": 53322332,
+							"sha256": "2697898bbd295ad1f0a0eae872320fee602c82d29f01ae90d9cbafeb353fc9b1"
+						},
+						"Cursed Realms.app/Contents/Resources/icon.icns": {
+							"size": 885720,
+							"sha256": "7dce0fba5177be4b41bcbccf362f975b500ee2a88e88a7cb2efefc6846d5c6f4"
+						},
+						"Cursed Realms.app/Contents/MacOS/Cursed Realms": {
+							"size": 149260672,
+							"sha256": "416ba2efd95b2e848dd518c39b9af9a23773b2bb3d675fe46f16d7bc20597be8"
+						}
+					},
+					"url": "https://raw.githubusercontent.com/D3VIN2000/Cursed-Realms-Downloads/main/Downloads/Beta%200.10/macOS/Cursed-Realms-Beta-0.10-macOS.zip",
+					"requires": "Apple Silicon und Intel"
+				},
+				"linux": {
+					"path": "Downloads/Beta 0.10/Linux/Cursed-Realms-Beta-0.10-Linux.tar.gz",
+					"size": 77395509,
+					"sha256": "acc92398187095d6119e856c082ce45f8f2722b9a22b60a9ccc0eaa8bcda7c1e",
+					"program": "Cursed Realms/CursedRealms.x86_64",
+					"files": {
+						"Cursed Realms/LIES_MICH.txt": {
+							"size": 556,
+							"sha256": "826d22c0e14b19bf32b6f823fc2adb2ea0fdbb85dff2b03c2728e3f2528692c6"
+						},
+						"Cursed Realms/BUILD_INFO.txt": {
+							"size": 291,
+							"sha256": "5d62255b2403e279bf2889f2b7740e7d4c7ab134989622a849cbec576c17d947"
+						},
+						"Cursed Realms/CursedRealms.x86_64": {
+							"size": 129150312,
+							"sha256": "64454c1df9be6d23384317c30c8477595a28ca4b8d9eee4240bc609e4eb347db"
+						}
+					},
+					"url": "https://raw.githubusercontent.com/D3VIN2000/Cursed-Realms-Downloads/main/Downloads/Beta%200.10/Linux/Cursed-Realms-Beta-0.10-Linux.tar.gz",
+					"requires": "64 Bit"
+				}
+			},
+			"is_beta": true
+		}
+	],
+	"history": [
+		{
+			"version": "0.9",
+			"stage": "Beta",
+			"date": "2026-12-31",
+			"headline": "Prestige, drei neue Welten, vier Helden und eine Story-Kampagne",
+			"summary": "Das bisher größte Update: Bringe deine Helden bis Level 1000, entdecke drei neue Welten und erlebe eine eigene, ziemlich schräge Geschichte, allein oder mit Freunden. Dein bisheriger Spielstand bleibt erhalten. Wer alles neu erleben möchte, legt einfach ein frisches Profil an.",
+			"save_version": 6,
+			"protocol": 12,
+			"sections": [
+				{
+					"title": "Story-Kampagne",
+					"items": [
+						"Eigener Held mit Namen, Aussehen, Klasse und Vorgeschichte. Sieben Klassen mit eigener Erfahrung und Talenten.",
+						"Sechs Gebiete, 34 Aufgaben, viele Gespräche, 49 Gegenstände und Bosse mit Verwaltungshintergrund.",
+						"Zu zweit bis zu viert spielbar. Jeder behält seinen Helden und seine Belohnungen.",
+						"Eigener Spielstand: Dein Hauptspiel wird davon nicht verändert."
+					]
+				},
+				{
+					"title": "Prestige",
+					"items": [
+						"Level 200, 500 und 1000 in einem einzigen Run. Jede Stufe bringt jedem Helden einen besonderen Skin.",
+						"Zwischen Level 210 und 950 warten 21 Meilensteine mit mehr Plätzen und höheren Stufen.",
+						"Truhen lohnen sich auf jedem Level.",
+						"Allein kannst du einen langen Run ruhen lassen und später fortsetzen."
+					]
+				},
+				{
+					"title": "Neue Welten",
+					"items": [
+						"Die versunkene Kathedrale: Die Flut kommt und geht.",
+						"Das vergessene Königreich: Richte Banner auf, bevor das Vergessen kommt.",
+						"Der Abgrund: Risse, Tiefe und etwas, das unten wartet.",
+						"Große Bosse stellen sich beim ersten Mal in einer kurzen Szene vor."
+					]
+				},
+				{
+					"title": "Neue Helden",
+					"items": [
+						"Runenjägerin, Schattenklinge, Berserker und Chronomantin, jeder mit eigener Waffe und Fähigkeit.",
+						"Viele neue Skins und Challenges."
+					]
+				},
+				{
+					"title": "Spielstand",
+					"items": [
+						"Vor der Umstellung legt das Spiel eine Sicherung an. Gelöscht wird nichts.",
+						"Neu im Hauptmenü: Profile. Dort beginnst du frisch oder lädst eine Sicherung."
+					]
+				}
+			],
+			"known_issues": [
+				"Koop klappt nur, wenn alle Beta 0.9 haben.",
+				"Starte einen umgestellten Spielstand nicht wieder mit Beta 0.8: Die alte Version kennt Prestige und neue Inhalte nicht und würde sie beim Speichern verlieren.",
+				"Windows und macOS warnen beim ersten Start, weil das Spiel kein bezahltes Zertifikat hat. Die Schritte stehen in der LIES_MICH.txt."
+			]
+		},
+		{
+			"version": "0.8",
+			"stage": "Beta",
+			"date": "2026-12-28",
+			"headline": "Gemeinsam weiter: Portal, Aufhelfen und neue Musik",
+			"summary": "Das Portal funktioniert zuverlässig, Aufhelfen wird nicht mehr von jedem kleinen Treffer abgebrochen, und jede Welt hat ihren eigenen Klang. Dazu Karten neu mischen, fairere Gegner und ein Menü für alle Heldenfähigkeiten. Dein Spielstand bleibt erhalten.",
+			"save_version": 5,
+			"protocol": 11,
+			"sections": [
+				{
+					"title": "Koop",
+					"items": [
+						"Portal: Der Gastgeber hält die Taste, und alle reisen zur selben Zeit. Eine Überblendung zeigt, wohin es geht.",
+						"Aufhelfen und Rituale: Kleine Treffer stören nicht mehr. Starke Treffer unterbrechen kurz und kosten nur einen Teil des Fortschritts.",
+						"Nach einem Bosssieg und nach jeder befreiten Welt stehen alle Gefallenen wieder auf.",
+						"Seelenschreine: Dein erstes Ritual im Run ist kostenlos, danach kostet es Gold. Der Preis steht vorher da, bezahlt wird nur, wenn es gelingt.",
+						"Der Bildschirm zum Weitermachen erscheint erst, wenn wirklich alle ausgeschieden sind."
+					]
+				},
+				{
+					"title": "Karten und Anzeige",
+					"items": [
+						"Auf jeder Karte steht, ob sie ein Item, eine Fähigkeit oder eine Waffe ist, und von welcher Stufe auf welche sie führt.",
+						"Neu mischen gegen Gold: ab 15 Gold, mit jedem Mal etwas teurer. Jeder zahlt nur für seine eigene Auswahl.",
+						"Verschmelzungen und Extraleben stehen immer im Bild.",
+						"Neues Menü „Fähigkeiten der Helden (Q)“ mit allen Werten, auch mitten im Run in der Pause."
+					]
+				},
+				{
+					"title": "Gegner und Welten",
+					"items": [
+						"Gegner erscheinen nicht mehr direkt neben oder hinter dir und nicht in Bäumen oder Felsen. Es kommen so viele wie vorher.",
+						"Händler, Automaten, Kühlschränke, Schreine und Portale stehen immer frei und erreichbar.",
+						"Geheime Orte stehen nicht mehr schief am Hang.",
+						"Beim Händler bist du kurz geschützt, statt wehrlos getroffen zu werden."
+					]
+				},
+				{
+					"title": "Klang",
+					"items": [
+						"Acht neue Musikstücke, fünf je Welt, mit weichen Übergängen.",
+						"Kristalle klingen leiser und wärmer, und viele auf einmal ergeben nur einen Klang."
+					]
+				}
+			],
+			"known_issues": [
+				"Koop klappt nur, wenn alle Beta 0.8 haben.",
+				"Windows und macOS warnen beim ersten Start, weil das Spiel kein bezahltes Zertifikat hat. Die Schritte stehen in der LIES_MICH.txt."
+			]
+		},
+		{
+			"version": "0.7",
+			"stage": "Beta",
+			"date": "2026-12-28",
+			"headline": "Feinschliff für Reisen und Koop",
+			"summary": "Viele kleine Fehler sind behoben, vor allem beim Reisen durch das Portal, im Koop und beim Händler. Dein Spielstand bleibt erhalten.",
+			"save_version": 5,
+			"protocol": 10,
+			"sections": [
+				{
+					"title": "Reisen",
+					"items": [
+						"Offene Karten gehen beim Durchgang durch das Portal nicht mehr verloren. Die Reise wartet auf sie.",
+						"Bomben und Fundstücke stehen in der neuen Welt sofort in der Anzeige.",
+						"Der Kühlschrank merkt sich nach einer Reise, was er schon verbessert hat.",
+						"Mitgebrachtes Gold zählt nicht noch einmal als verdient.",
+						"Nach einer Reise zeigt „Noch einmal“ die Welt, in der es wirklich losgeht, und übernimmt deine Wahl von Endlosmodus und Seed."
+					]
+				},
+				{
+					"title": "Koop",
+					"items": [
+						"Gegner erreichen jetzt auch Mitspieler, die auf Felsen oder Ruinen stehen.",
+						"Stand beim Sieg noch ein Händlerfenster offen, war die Maus gefangen. Das ist behoben.",
+						"Beim Spielautomaten bekommt den halben Einsatz nur zurück, wer gespielt hat."
+					]
+				},
+				{
+					"title": "Bedienung",
+					"items": [
+						"Die Benutzen-Taste schließt Händler und Kühlschrank wieder richtig. Bisher ging das Fenster oft sofort neu auf.",
+						"Mit B am Controller schließt du Menüs, ohne dass dein Held gleich losrast.",
+						"Die Regler in den Einstellungen laufen ruhiger."
+					]
+				}
+			],
+			"known_issues": [
+				"Koop klappt nur, wenn alle Beta 0.7 haben.",
+				"Windows und macOS warnen beim ersten Start, weil das Spiel kein bezahltes Zertifikat hat. Die Schritte stehen in der LIES_MICH.txt."
+			]
+		},
+		{
+			"version": "0.6",
+			"stage": "Beta",
+			"date": "2026-12-27",
+			"headline": "Der Launcher ist da",
+			"summary": "Cursed Realms hat jetzt ein eigenes Programm zum Installieren, Aktualisieren und Starten. Im Spiel zeigt die Kamera neue Bosse besser.",
+			"save_version": 5,
+			"protocol": 9,
+			"sections": [
+				{
+					"title": "Neu: der Launcher",
+					"items": [
+						"Installiert das Spiel in einen Ordner deiner Wahl und startet es.",
+						"Sieht beim Öffnen nach Updates und lädt sie auf Knopfdruck. Abgebrochene Downloads gehen dort weiter, wo sie aufgehört haben.",
+						"Sichert deinen Spielstand vor jedem Versionswechsel und holt Sicherungen zurück.",
+						"Zeigt Änderungen, Bilder und deinen Fortschritt."
+					]
+				},
+				{
+					"title": "Bosse",
+					"items": [
+						"Beim ersten Treffen fährt die Kamera weiter zurück. Der Boss und dein Held sind jetzt zusammen im Bild.",
+						"Die Lebensleiste des Bosses erscheint erst nach seinem Auftritt. Vorher lag sie genau vor ihm.",
+						"Der große Name steht tiefer und verdeckt deinen Helden nicht mehr."
+					]
+				}
+			],
+			"explanations": [
+				{
+					"title": "Der Launcher und dein Spielstand",
+					"what": "Der Launcher kann deinen Spielstand sichern, zurücksetzen und wiederherstellen.",
+					"why": "Bisher musstest du dafür Dateien von Hand kopieren.",
+					"how": "Zurücksetzen fragt zweimal nach und legt vorher immer eine Sicherung mit Datum an.",
+					"where": "Im Launcher links unter „Spielstand“."
+				}
+			],
+			"known_issues": [
+				"Windows und macOS warnen beim ersten Start, weil das Spiel kein bezahltes Zertifikat hat. Die Schritte stehen in der LIES_MICH.txt.",
+				"Auf echtem macOS wurde das Spiel noch nie ausprobiert."
+			]
+		},
+		{
+			"version": "0.5",
+			"stage": "Beta",
+			"date": "2026-12-27",
+			"headline": "Andy, Prüfsteine und Aufträge",
+			"summary": "Ein Held mit nur einem Leben, freiwillige Aufgaben im Run, viele neue Challenges, dazu neue Musik und Auftritte für alle Bosse.",
+			"save_version": 5,
+			"protocol": 9,
+			"sections": [
+				{
+					"title": "Held",
+					"items": [
+						"Andy: ein Junge mit Steinen in der Tasche, nur einem Leben und höchstens zwei Waffen. Dafür trifft jeder dritte Stein den Kopf.",
+						"Alle zehn Helden ruhen auf ihre eigene Art, auch mitten im Run."
+					]
+				},
+				{
+					"title": "Ziele",
+					"items": [
+						"Prüfsteine: Alle paar Minuten erscheint eine freiwillige Aufgabe mit Gold und einer goldenen Truhe als Lohn.",
+						"Aufträge: drei wechselnde Ziele, die auch nach vielen Runs noch Orden bringen.",
+						"25 neue Challenges und zehn Skins, die es nur dafür gibt.",
+						"Der Orden-Shop ist rund ein Viertel günstiger."
+					]
+				},
+				{
+					"title": "Bosse, Truhen und Klang",
+					"items": [
+						"Eigene Auftritte, Abgänge und Musik für jeden Boss.",
+						"Truhen öffnen sich mit Licht und Funken.",
+						"Zwölf Musikstücke für die Welten. Wird es eng, kommen Trommeln dazu."
+					]
+				}
+			],
+			"explanations": [
+				{
+					"title": "Prüfsteine",
+					"what": "Kleine Aufgaben: einem Ansturm standhalten, einen Elitegegner jagen, Irrlichter fangen oder etwas Leben opfern.",
+					"why": "Zwischen zwei Bossen gab es wenig zu entscheiden. Jetzt fragst du dich, ob sich das Risiko lohnt.",
+					"how": "Stell dich zu dem Stein und nimm die Aufgabe an. Du kannst ihn auch stehen lassen.",
+					"where": "In jedem Run, alle paar Minuten."
+				},
+				{
+					"title": "Aufträge",
+					"what": "Drei Ziele, die sich nach dem Erledigen abwechseln. Jeder bringt 2 bis 5 Orden.",
+					"why": "Challenges zählen nur einmal. Aufträge gehen immer weiter.",
+					"how": "Einfach spielen. Einen Auftrag darfst du nach jedem Run tauschen.",
+					"where": "Im Challenge-Menü. Im Run zeigt sie das Pausenmenü unter „Ziele“."
+				},
+				{
+					"title": "Andy freischalten",
+					"what": "Andy gibt es nicht im Shop.",
+					"why": "Wer ihn spielt, soll vorher wissen, wie sich ein Run mit wenig Waffen anfühlt.",
+					"how": "Befreie eine beliebige Welt mit höchstens zwei Waffen und ohne einen Sturz.",
+					"where": "Die Bedingung steht in der Heldenauswahl."
+				}
+			],
+			"known_issues": [
+				"Beim ersten Treffen verdeckt die Lebensleiste den Boss. In Beta 0.6 behoben.",
+				"Windows und macOS warnen beim ersten Start, weil das Spiel kein bezahltes Zertifikat hat.",
+				"Auf echtem macOS wurde das Spiel noch nie ausprobiert."
+			]
+		},
+		{
+			"version": "0.4",
+			"stage": "Beta",
+			"date": "2026-12-27",
+			"headline": "Die Frostmark",
+			"summary": "Eine vierte Welt voller Schnee, zwei neue Helden und eigene Klassenfähigkeiten für alle.",
+			"save_version": 4,
+			"protocol": 8,
+			"sections": [
+				{
+					"title": "Welt",
+					"items": [
+						"Die Frostmark mit Schneestürmen, Lawinen, Glatteis, acht Gegnern und drei Bossen.",
+						"Helfer, Schildträger und Rudel, die dich einkreisen, in allen Welten."
+					]
+				},
+				{
+					"title": "Helden",
+					"items": [
+						"Zwei neue Helden: Alchemistin und Mönch.",
+						"Jeder Held hat eine Klassenfähigkeit und eine Aura für die Gruppe."
+					]
+				},
+				{
+					"title": "Kampf und Shop",
+					"items": [
+						"Geschosse treffen den vordersten Gegner zuerst. Durchschlag wird mit jedem Gegner schwächer.",
+						"Gestaffelte Preise im Orden-Shop und 76 Challenges."
+					]
+				}
+			],
+			"known_issues": [
+				"Gemeinsam spielen geht nur mit Beta 0.4, nicht mit neueren Versionen.",
+				"Spielstände aus Beta 0.5 und neuer kennt diese Version nur zum Teil."
+			]
+		},
+		{
+			"version": "0.3",
+			"stage": "Beta",
+			"date": "2026-12-26",
+			"headline": "Zusammen weiter",
+			"summary": "Koop mit Aufhelfen, Portale in die nächste Welt und Bosse mit neuen Tricks.",
+			"sections": [
+				{
+					"title": "Koop",
+					"items": [
+						"Gestürzten Mitspielern aufhelfen, Seelenrune und Seelenschrein.",
+						"Orden-Shop direkt in der Lobby."
+					]
+				},
+				{
+					"title": "Welt",
+					"items": [
+						"Portal in die nächste Welt mit der ganzen Ausrüstung.",
+						"Händlerin, Kühlschrank, Glücksautomat und nachwachsende Truhen."
+					]
+				},
+				{
+					"title": "Bosse",
+					"items": [
+						"Heilung, Bannschild, Angriffsfolgen und ein letztes Gefecht."
+					]
+				}
+			]
+		},
+		{
+			"version": "0.2",
+			"stage": "Beta",
+			"date": "2026-12-26",
+			"headline": "Windows, macOS und Linux",
+			"summary": "Fertige Programme für drei Betriebssysteme, Controller und eine neue Koop-Lobby.",
+			"sections": [
+				{
+					"title": "Neu",
+					"items": [
+						"Fassungen für Windows, macOS und Linux.",
+						"Controller im Spiel und in den Menüs.",
+						"Koop-Lobby mit 3D-Helden und Bereit-Anzeige.",
+						"Atombombe, Endlosmodus und Vorteile vor dem Run.",
+						"Waffen tauschen."
+					]
+				}
+			]
+		},
+		{
+			"version": "0.1",
+			"stage": "Beta",
+			"date": "2026-12-26",
+			"headline": "Der Anfang",
+			"summary": "Drei Welten, sieben Helden und zum ersten Mal gemeinsam spielen.",
+			"sections": [
+				{
+					"title": "Neu",
+					"items": [
+						"Gemeinsam spielen mit 2 bis 4 Spielern.",
+						"Drei Welten, sieben Helden, Verschmelzungen, Challenges und Orden-Shop.",
+						"Lebensbalken über Gegnern und ein lebendiges Hauptmenü."
+					]
+				}
+			]
+		}
+	],
+	"news": [
+		{
+			"date": "2026-12-31",
+			"title": "Beta 0.9 ist da",
+			"kind": "neu",
+			"text": "Story-Kampagne, Prestige bis Level 1000, drei neue Welten und vier neue Helden. Dein Spielstand bleibt erhalten."
+		},
+		{
+			"date": "2026-12-31",
+			"title": "Frisch anfangen? Deine Entscheidung",
+			"kind": "hinweis",
+			"text": "Beta 0.9 erweitert Fortschritt und Speichern grundlegend. Im Spiel kannst du unter Profile neu beginnen, dein alter Stand bleibt liegen. Koop geht nur, wenn alle Beta 0.9 haben."
+		}
+	],
+	"names": {
+		"heroes": {
+			"knight": {
+				"title": "Ritter",
+				"free": true
+			},
+			"ranger": {
+				"title": "Waldläuferin",
+				"free": false
+			},
+			"paladin": {
+				"title": "Paladin",
+				"free": false
+			},
+			"hunter": {
+				"title": "Kopfgeldjägerin",
+				"free": false
+			},
+			"mage": {
+				"title": "Magier",
+				"free": false
+			},
+			"barbarian": {
+				"title": "Barbarin",
+				"free": false
+			},
+			"necromancer": {
+				"title": "Nekromantin",
+				"free": false
+			},
+			"alchemist": {
+				"title": "Alchemistin",
+				"free": false
+			},
+			"monk": {
+				"title": "Mönch",
+				"free": false
+			},
+			"andy": {
+				"title": "Andy",
+				"free": false
+			}
+		},
+		"worlds": {
+			"forest": {
+				"title": "Der Wald",
+				"free": true
+			},
+			"castle": {
+				"title": "Das verfluchte Schloss",
+				"free": false
+			},
+			"volcano": {
+				"title": "Die Glutlande",
+				"free": false
+			},
+			"frost": {
+				"title": "Die Frostmark",
+				"free": false
+			}
+		},
+		"totals": {
+			"orders": 101
+		}
+	},
+	"min_launcher": "1.2"
+}

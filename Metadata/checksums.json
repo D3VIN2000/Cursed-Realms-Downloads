@@ -1,0 +1,77 @@
+{
+	"algorithm": "sha256",
+	"files": {
+		"Downloads/Beta 0.12/Windows/Cursed-Realms-Beta-0.12-Windows.zip": {
+			"size": 84814697,
+			"sha256": "392549e5faad278cb097f4d50d7c75e10c578f41fd3cb9732dde39a795dbb573"
+		},
+		"Downloads/Beta 0.12/macOS/Cursed-Realms-Beta-0.12-macOS.zip": {
+			"size": 104706806,
+			"sha256": "e8bfd07c56e941f38f1d2d3f423fffb368e7ea4946b623b5ac1be67238c3caeb"
+		},
+		"Downloads/Beta 0.12/Linux/Cursed-Realms-Beta-0.12-Linux.tar.gz": {
+			"size": 77560460,
+			"sha256": "46ac4110309ca346513e29f643b80ef10835bb3b6caa94373d02178b36723f33"
+		},
+		"Downloads/Beta 0.11/Windows/Cursed-Realms-Beta-0.11-Windows.zip": {
+			"size": 84778596,
+			"sha256": "af4679b88393cb3b2b8ac655198e62f592b82b1725b92d56a9626b24ea2933f0"
+		},
+		"Downloads/Beta 0.11/macOS/Cursed-Realms-Beta-0.11-macOS.zip": {
+			"size": 104671145,
+			"sha256": "9080eed4c25e686d4a678205eb33c81dff50c41e57f0513162c4e0770efa110e"
+		},
+		"Downloads/Beta 0.11/Linux/Cursed-Realms-Beta-0.11-Linux.tar.gz": {
+			"size": 77522318,
+			"sha256": "f5049205836000bfb42bbe77d4f39c5537c2df071ea0c0f3320545973ef00f16"
+		},
+		"Media/0.11/sturm.webp": {
+			"size": 94116,
+			"sha256": "abca778af9b9f4e5a58b2532d767603ff7ccba4b58639cdbef0c7a31408e48e9"
+		},
+		"Media/0.11/eis.webp": {
+			"size": 107650,
+			"sha256": "319a1265e6808e65b2f48ce756631d5e33eb09addc7ed48478c87e93420ad4df"
+		},
+		"Media/0.11/gegner.webp": {
+			"size": 118624,
+			"sha256": "4f0e7fe4ea08c0ab99706abcee4c3b56d81b271a77b2a97b0a6e260fc5ff9f7d"
+		},
+		"Downloads/Beta 0.10/Windows/Cursed-Realms-Beta-0.10-Windows.zip": {
+			"size": 84653002,
+			"sha256": "bf4de75a2093e222a10a4fe9028eb4ceb53e4ea6d34feee5c1ef3aac83dc1df5"
+		},
+		"Downloads/Beta 0.10/macOS/Cursed-Realms-Beta-0.10-macOS.zip": {
+			"size": 104549790,
+			"sha256": "26ac32c569352c48c4f3e860a46342ce7655adcdfb26997bbe0fbc075a5c0d50"
+		},
+		"Downloads/Beta 0.10/Linux/Cursed-Realms-Beta-0.10-Linux.tar.gz": {
+			"size": 77395509,
+			"sha256": "acc92398187095d6119e856c082ce45f8f2722b9a22b60a9ccc0eaa8bcda7c1e"
+		},
+		"Media/0.10/eigene_helden.webp": {
+			"size": 91558,
+			"sha256": "62bbd7aa14fac66a47558980a5dcfcdac48e5ebec4aafb20ede1856d271bd2e7"
+		},
+		"Media/0.10/spiegel.webp": {
+			"size": 63686,
+			"sha256": "f706f4101cf9276f9030429044f2b3eb63de047f0a2e7d442553b9152e665716"
+		},
+		"Media/0.10/faehigkeiten.webp": {
+			"size": 78240,
+			"sha256": "3f9705fe483ecdeefc81010216f2ffc165da1b0e3dfcdb93a1c712b2254cdbbf"
+		},
+		"Launcher/Windows/Cursed-Realms-Launcher-1.2-Windows.zip": {
+			"size": 40427407,
+			"sha256": "6c88f7425029055f58aa763b4cc201a13a35ac2b8529ae190cebde4bc980c44b"
+		},
+		"Launcher/macOS/Cursed-Realms-Launcher-1.2-macOS.zip": {
+			"size": 62283192,
+			"sha256": "ea3ad75912b12e82da66c6307554e8569ca92076209d3c0ad27341892cf38d7c"
+		},
+		"Launcher/Linux/Cursed-Realms-Launcher-1.2-Linux.tar.gz": {
+			"size": 33214183,
+			"sha256": "399395936c2cc81fcfd084449e594270c52191ac963c9d79d49b6566139d227c"
+		}
+	}
+}

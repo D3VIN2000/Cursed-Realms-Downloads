@@ -1,0 +1,117 @@
+{
+	"format": 1,
+	"kind": "launcher",
+	"game": "Cursed Realms",
+	"base_url": "https://raw.githubusercontent.com/D3VIN2000/Cursed-Realms-Downloads/main/",
+	"serial": 527520,
+	"published": "2027-01-02",
+	"versions": [
+		{
+			"version": "1.2",
+			"stage": "Launcher",
+			"date": "2026-12-27",
+			"headline": "Ohne Konto, für alle",
+			"summary": "Der Launcher lädt jetzt von der öffentlichen Downloadseite. Eine Anmeldung bei GitHub ist nicht mehr nötig.",
+			"sections": [
+				{
+					"title": "Neu",
+					"items": [
+						"Kein GitHub-Konto, keine Einladung, keine Anmeldung. Herunterladen, öffnen, installieren, spielen.",
+						"Unter „Info“ kommst du zur Downloadseite und kannst Fehler melden."
+					]
+				},
+				{
+					"title": "Verbessert",
+					"items": [
+						"Nach Updates zu sehen geht schneller.",
+						"Kurze Ausfälle des Internets brechen einen Download nicht mehr ab.",
+						"Der offene Launcher sieht alle 30 Minuten nach Updates."
+					]
+				}
+			],
+			"known_issues": [
+				"Auf echtem Windows und macOS noch nicht ausprobiert."
+			],
+			"platforms": {
+				"windows": {
+					"path": "Launcher/Windows/Cursed-Realms-Launcher-1.2-Windows.zip",
+					"size": 40427407,
+					"sha256": "6c88f7425029055f58aa763b4cc201a13a35ac2b8529ae190cebde4bc980c44b",
+					"program": "Cursed Realms Launcher/CursedRealmsLauncher.exe",
+					"files": {
+						"Cursed Realms Launcher/CursedRealmsLauncher.exe": {
+							"size": 107492296,
+							"sha256": "0a32961bc1cbb133ba3cf3fedcc8a80679a005e175956f428e7cfd9bba92dd4a"
+						},
+						"Cursed Realms Launcher/LIES_MICH.txt": {
+							"size": 717,
+							"sha256": "30e437cb91ed5a7104272cc2ba9206d7570f06fd12d576e1f9da07f4f8bdaa27"
+						}
+					},
+					"url": "https://raw.githubusercontent.com/D3VIN2000/Cursed-Realms-Downloads/main/Launcher/Windows/Cursed-Realms-Launcher-1.2-Windows.zip",
+					"requires": "Windows 10 oder neuer"
+				},
+				"macos": {
+					"path": "Launcher/macOS/Cursed-Realms-Launcher-1.2-macOS.zip",
+					"size": 62283192,
+					"sha256": "ea3ad75912b12e82da66c6307554e8569ca92076209d3c0ad27341892cf38d7c",
+					"program": "Cursed Realms Launcher.app/Contents/MacOS/Cursed Realms Launcher",
+					"files": {
+						"Cursed Realms Launcher.app/Contents/Info.plist": {
+							"size": 1882,
+							"sha256": "995c32cce054c62ab0c6e28430faef668c53802814a461c1041ba2a2921b4403"
+						},
+						"Cursed Realms Launcher.app/Contents/_CodeSignature/CodeResources": {
+							"size": 3201,
+							"sha256": "3171788a944ea8c7f96e91d340d0fa01f67e7045d10a727c686089b2312db9e8"
+						},
+						"Cursed Realms Launcher.app/Contents/PkgInfo": {
+							"size": 9,
+							"sha256": "7e50a30efad50208a173203ced60818d693bb61266b75aa10927d1a2adce80cb"
+						},
+						"Cursed Realms Launcher.app/Contents/Resources/PrivacyInfo.xcprivacy": {
+							"size": 229,
+							"sha256": "0535353bb08c25b8ce5ed9ac7e442a5994f402e0f6cbc4bed668cfc63c2ceac3"
+						},
+						"Cursed Realms Launcher.app/Contents/Resources/Cursed Realms Launcher.pck": {
+							"size": 2915256,
+							"sha256": "80da682060ebf6cb4559621ca8d79b06645d06b0d50703c83b9509a7684aa6a8"
+						},
+						"Cursed Realms Launcher.app/Contents/Resources/icon.icns": {
+							"size": 885720,
+							"sha256": "7dce0fba5177be4b41bcbccf362f975b500ee2a88e88a7cb2efefc6846d5c6f4"
+						},
+						"Cursed Realms Launcher.app/Contents/MacOS/Cursed Realms Launcher": {
+							"size": 149260672,
+							"sha256": "7e9d03f5844f1021f7a3272cf6388d3d55209b42bd6b8012b162a244e03424ec"
+						}
+					},
+					"url": "https://raw.githubusercontent.com/D3VIN2000/Cursed-Realms-Downloads/main/Launcher/macOS/Cursed-Realms-Launcher-1.2-macOS.zip",
+					"requires": "Apple Silicon und Intel"
+				},
+				"linux": {
+					"path": "Launcher/Linux/Cursed-Realms-Launcher-1.2-Linux.tar.gz",
+					"size": 33214183,
+					"sha256": "399395936c2cc81fcfd084449e594270c52191ac963c9d79d49b6566139d227c",
+					"program": "Cursed Realms Launcher/CursedRealmsLauncher.x86_64",
+					"files": {
+						"Cursed Realms Launcher/LIES_MICH.txt": {
+							"size": 506,
+							"sha256": "cdc9b3d9d4505d59b2193385695780f5aa137f9a600fc69fba4392ccfe60e49b"
+						},
+						"Cursed Realms Launcher/CursedRealmsLauncher.x86_64": {
+							"size": 78743240,
+							"sha256": "b519ad8372b0d41f5c8b9d60ff1e339e3a1bd1525d1c25203993fffe78328d58"
+						}
+					},
+					"url": "https://raw.githubusercontent.com/D3VIN2000/Cursed-Realms-Downloads/main/Launcher/Linux/Cursed-Realms-Launcher-1.2-Linux.tar.gz",
+					"requires": "64 Bit"
+				}
+			}
+		}
+	],
+	"history": [],
+	"news": [],
+	"names": {},
+	"min_launcher": "0.0"
+}

@@ -1,0 +1,17 @@
+# Prüft nach jeder Veröffentlichung unabhängig, ob alles vollständig, echt und erlaubt ist.
+# Darf nur lesen und braucht keine Geheimnisse.
+name: Dateien prüfen
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 .github/pruefen.py
